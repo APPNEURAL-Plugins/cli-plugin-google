@@ -1,4 +1,4 @@
-# @appneural/plugin-google
+# @appneural/cli-plugin-google
 
 plugin-google plugin for APPNEURAL CLI
 
